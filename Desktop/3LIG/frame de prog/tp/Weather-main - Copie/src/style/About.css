@@ -1,0 +1,22 @@
+.about-container {
+  max-width: 700px;
+  margin: 80px auto;
+  padding: 40px;
+  background-color: #f9fafc;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.about-title {
+  font-size: 2rem;
+  color: #0078d7;
+  margin-bottom: 15px;
+}
+
+.about-text {
+  font-size: 1.1rem;
+  color: #444;
+  line-height: 1.6;
+}
